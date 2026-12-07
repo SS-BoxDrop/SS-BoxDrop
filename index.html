@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="SS BOXDROP — quality electronics at honest prices.">
+<title>SS BOXDROP | Smart Everyday Electronics</title>
+<style>
+:root{--navy:#07182d;--navy2:#0d2746;--blue:#1677d2;--cyan:#43d5e8;--ink:#12243a;--muted:#718096;--line:#e7edf4;--paper:#f4f7fb;--green:#15965a}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:Inter,Arial,sans-serif;line-height:1.5}
+a{text-decoration:none;color:inherit}.container{width:min(1160px,92%);margin:auto}
+.announce{background:#041225;color:#d9e8f7;text-align:center;padding:9px;font-size:12px;letter-spacing:.4px}
+header{background:#fff;position:sticky;top:0;z-index:10;border-bottom:1px solid var(--line)}
+.nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:24px}
+.brand{font-size:25px;font-weight:950;letter-spacing:1.4px;color:var(--navy)}.brand i{font-style:normal;color:var(--blue)}
+.navlinks{display:flex;gap:26px;color:#526278;font-size:13px;font-weight:700}.navlinks a:hover{color:var(--blue)}
+.btn{display:inline-flex;align-items:center;justify-content:center;padding:13px 19px;border-radius:9px;background:var(--blue);color:#fff;font-size:13px;font-weight:800;border:0;transition:.2s}
+.btn:hover{transform:translateY(-2px);filter:brightness(1.06)}.btn.dark{background:var(--navy)}.btn.outline{background:transparent;color:var(--navy);border:1px solid #cbd7e5}
+.hero{background:radial-gradient(circle at 78% 35%,#174e7e 0,#0b294a 35%,#07182d 72%);color:white;overflow:hidden}
+.hero-inner{min-height:520px;display:grid;grid-template-columns:1.03fr .97fr;align-items:center;gap:38px;padding:56px 0}
+.kicker{display:inline-flex;align-items:center;gap:8px;border:1px solid #ffffff35;background:#ffffff0d;border-radius:30px;padding:7px 12px;color:#bfe9ff;font-size:11px;font-weight:800;letter-spacing:1.2px;text-transform:uppercase}
+.dot{width:7px;height:7px;border-radius:50%;background:var(--cyan);box-shadow:0 0 12px var(--cyan)}
+h1{font-size:clamp(42px,5.5vw,66px);line-height:1.02;letter-spacing:-2px;margin:20px 0 18px}
+h1 em{font-style:normal;color:var(--cyan)}.hero-copy{font-size:16px;line-height:1.8;color:#c6d6e8;max-width:530px;margin:0 0 27px}
+.hero-actions{display:flex;gap:12px;flex-wrap:wrap}.hero .outline{color:white;border-color:#ffffff55}
+.hero-visual{position:relative;min-height:360px;display:grid;place-items:center}
+.hero-glow{position:absolute;width:360px;height:360px;border-radius:50%;background:#31b8e522;filter:blur(12px)}
+.hero-product{position:relative;width:min(100%,490px);height:360px;object-fit:contain;background:#fff;border-radius:24px;padding:18px;box-shadow:0 30px 70px #0007;transform:rotate(-2deg)}
+.floating{position:absolute;right:0;bottom:15px;background:#fff;color:var(--navy);padding:13px 17px;border-radius:12px;box-shadow:0 12px 35px #0004;font-size:12px;font-weight:800}
+.floating b{display:block;font-size:19px;color:var(--blue)}
+.trustbar{background:#fff;border-bottom:1px solid var(--line)}
+.trust{display:grid;grid-template-columns:repeat(3,1fr);gap:15px;padding:19px 0}
+.trust-item{display:flex;align-items:center;justify-content:center;gap:10px;font-size:12px;font-weight:800;color:#43546b}
+.trust-icon{width:34px;height:34px;display:grid;place-items:center;border-radius:10px;background:#eaf4ff;color:var(--blue);font-size:17px}
+section{padding:68px 0}.heading{display:flex;justify-content:space-between;align-items:end;gap:20px;margin-bottom:28px}
+.overline{color:var(--blue);font-size:11px;font-weight:900;letter-spacing:1.6px;text-transform:uppercase}
+h2{font-size:34px;line-height:1.1;color:var(--navy);margin:8px 0}.sub{color:var(--muted);font-size:14px;margin:8px 0 0}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:17px}
+.card{background:#fff;border:1px solid var(--line);border-radius:16px;overflow:hidden;box-shadow:0 7px 24px #10243a08;display:flex;flex-direction:column;transition:.22s}
+.card:hover{transform:translateY(-5px);box-shadow:0 18px 40px #10243a13}
+.photo{height:225px;background:#fff;position:relative;display:grid;place-items:center;padding:13px}
+.photo img{width:100%;height:100%;object-fit:contain}
+.label{position:absolute;top:13px;left:13px;background:#eaf4ff;color:#1265b3;border-radius:30px;padding:6px 9px;font-size:9px;font-weight:900;text-transform:uppercase;letter-spacing:.7px}
+.info{padding:17px;display:flex;flex-direction:column;flex:1}
+.info h3{font-size:16px;line-height:1.3;margin:5px 0 7px;color:var(--navy)}
+.info p{font-size:12px;color:var(--muted);margin:0 0 13px;min-height:37px}
+.price{font-size:23px;font-weight:950;color:var(--navy);margin:0 0 14px}
+.info .btn{width:100%;margin-top:auto}
+.packs{display:grid;grid-template-columns:1fr 1fr;gap:7px;margin:0 0 14px}
+.pack{background:#f2f6fb;border-radius:8px;padding:9px;font-size:10px;color:#65758b}
+.pack b{display:block;color:var(--navy);font-size:16px;margin:3px 0}
+.section-dark{background:var(--navy);color:white}
+.section-dark h2{color:white}.section-dark .sub{color:#b9c9dc}
+.delivery-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:28px}
+.delivery-card{background:#102b4b;border:1px solid #ffffff1c;border-radius:16px;padding:25px}
+.delivery-card .badge{display:inline-block;padding:6px 10px;border-radius:30px;background:#123f38;color:#8df0bd;font-size:10px;font-weight:900;letter-spacing:.7px}
+.delivery-card .badge.blue{background:#173e68;color:#a8d8ff}
+.delivery-card h3{font-size:21px;margin:14px 0 8px}.delivery-card p,.delivery-card li{font-size:13px;color:#c2d1e2}
+.delivery-card ul{padding-left:18px;margin-bottom:0}.delivery-card li{margin:7px 0}
+.how{display:grid;grid-template-columns:repeat(4,1fr);gap:13px;margin-top:27px}
+.step{background:#fff;border:1px solid var(--line);border-radius:14px;padding:19px}
+.step .n{font-size:11px;font-weight:900;color:var(--blue);letter-spacing:1px}
+.step h3{font-size:14px;color:var(--navy);margin:8px 0 4px}.step p{font-size:12px;color:var(--muted);margin:0}
+.social{background:linear-gradient(110deg,#e9f4ff,#fff);border:1px solid #dbeafa;border-radius:18px;padding:30px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.social h2{font-size:26px;margin:0 0 5px}.social p{font-size:13px;color:var(--muted);margin:0}
+footer{background:#041225;color:#9fb1c7;padding:25px 0;text-align:center;font-size:11px}
+.float{position:fixed;right:18px;bottom:18px;z-index:12;border-radius:30px;box-shadow:0 10px 30px #07182d55}
+.smallprint{font-size:11px;color:#8794a5;margin-top:15px}
+@media(max-width:900px){.grid{grid-template-columns:repeat(2,1fr)}.hero-inner{grid-template-columns:1fr 1fr}.navlinks{gap:13px}.how{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:620px){.nav{height:auto;min-height:70px;flex-wrap:wrap;padding:13px 0}.brand{font-size:22px}.navlinks{order:3;width:100%;justify-content:space-between;font-size:11px}.nav>.btn{padding:10px 12px}.hero-inner{grid-template-columns:1fr;padding:45px 0 35px}.hero-visual{min-height:265px}.hero-product{height:260px;width:90%}.floating{right:2px;bottom:0}.trust{grid-template-columns:1fr;gap:9px;padding:14px 0}.trust-item{justify-content:flex-start}section{padding:48px 0}.heading{display:block}h2{font-size:29px}.grid{gap:10px}.photo{height:160px;padding:8px}.info{padding:12px}.info h3{font-size:14px}.info p{font-size:11px;min-height:48px}.price{font-size:19px}.packs{grid-template-columns:1fr}.delivery-grid{grid-template-columns:1fr}.how{grid-template-columns:1fr 1fr}.social{display:block}.social .btn{margin-top:15px}}
+</style></head>
+<body>
+<div class="announce">FREE HOME DELIVERY + CASH ON DELIVERY IN LAHORE &nbsp; • &nbsp; SHIPPING ACROSS PAKISTAN</div>
+<header><div class="container nav">
+<a class="brand" href="#">SS <i>BOXDROP</i></a>
+<nav class="navlinks"><a href="#products">Products</a><a href="#delivery">Delivery & Payment</a><a href="#order">How to Order</a></nav>
+<a class="btn dark" href="https://wa.me/923379789111">WhatsApp Us ↗</a>
+</div></header>
+<main>
+<div class="hero"><div class="container hero-inner">
+<div>
+<div class="kicker"><span class="dot"></span> Smart everyday electronics</div>
+<h1>Make everyday<br>living <em>smarter.</em></h1>
+<p class="hero-copy">Useful electrical essentials, carefully selected for your home. Explore our products, check clear prices and order directly from SS BOXDROP.</p>
+<div class="hero-actions"><a class="btn" href="#products">Explore Products ↓</a><a class="btn outline" href="https://www.facebook.com/share/1A2pfUm8X9/">Visit Facebook ↗</a></div>
+</div>
+<div class="hero-visual"><div class="hero-glow"></div><img class="hero-product" src="assets/extension.webp" alt="SS BOXDROP extension lead with voltage meter"><div class="floating">HOME & ELECTRICAL ESSENTIALS<b>From Rs. 899</b></div></div>
+</div></div>
+<div class="trustbar"><div class="container trust">
+<div class="trust-item"><span class="trust-icon">⌂</span> Free home delivery in Lahore</div>
+<div class="trust-item"><span class="trust-icon">✓</span> Lahore Cash on Delivery</div>
+<div class="trust-item"><span class="trust-icon">↗</span> WhatsApp order confirmation</div>
+</div></div>
+<section id="products"><div class="container">
+<div class="heading"><div><div class="overline">Shop our collection</div><h2>Featured Products</h2><p class="sub">Real product photos • Clear prices • Easy WhatsApp ordering</p></div><a class="btn outline" href="https://wa.me/923379789111">Ask about a product</a></div>
+<div class="grid">
+<article class="card"><div class="photo"><span class="label">Premium pick</span><img src="assets/racket.jpg" alt="Electric mosquito racket"></div><div class="info"><h3>Electric Mosquito Racket</h3><p>Rechargeable electric mosquito racket. High-quality product.</p><div class="price">Rs. 2,350</div><a class="btn" href="https://wa.me/923379789111?text=I%20want%20to%20order%20the%20Electric%20Mosquito%20Racket%20for%20Rs.%202%2C350.">Order on WhatsApp</a></div></article>
+<article class="card"><div class="photo"><span class="label">Model 813</span><img src="assets/millat-813.webp" alt="Millat insect killer LED model 813"></div><div class="info"><h3>Millat Insect Killer LED</h3><p>TEC Millat insect killer LED anti-mosquito device.</p><div class="price">Rs. 899</div><a class="btn" href="https://wa.me/923379789111?text=I%20want%20to%20order%20the%20Millat%20Insect%20Killer%20LED%20Model%20813%20for%20Rs.%20899.">Order on WhatsApp</a></div></article>
+<article class="card"><div class="photo"><span class="label">3000W rating stated</span><img src="assets/extension.webp" alt="Extension lead with voltage meter"></div><div class="info"><h3>Extension Lead with Voltage Meter</h3><p>Multiple sockets, digital voltage display and USB charging ports.</p><div class="price">Rs. 4,599</div><a class="btn" href="https://wa.me/923379789111?text=I%20want%20to%20order%20the%20Extension%20Lead%20for%20Rs.%204%2C599.">Order on WhatsApp</a></div></article>
+<article class="card"><div class="photo"><span class="label">2-pin + 3-pin mix</span><img src="assets/socket-covers.webp" alt="Child safety socket covers"></div><div class="info"><h3>Child Safety Socket Covers</h3><p>Mixed packs with both 2-pin and 3-pin covers.</p><div class="packs"><div class="pack">10-piece pack<b>Rs. 680</b>5 + 5 pieces</div><div class="pack">20-piece pack<b>Rs. 980</b>10 + 10 pieces</div></div><a class="btn" href="https://wa.me/923379789111?text=I%20want%20to%20order%20socket%20covers.%20Please%20confirm%2010-piece%20or%2020-piece%20pack.">Choose pack on WhatsApp</a></div></article>
+</div><p class="smallprint">Prices are in PKR. Product availability is confirmed when you contact us.</p>
+</div></section>
+<section id="delivery" class="section-dark"><div class="container">
+<div class="overline" style="color:#68c8ff">Straightforward delivery</div><h2>Delivery & Payment</h2><p class="sub">Know exactly how payment and delivery work before you order.</p>
+<div class="delivery-grid">
+<div class="delivery-card"><span class="badge">LAHORE</span><h3>Free Home Delivery + COD</h3><p>For addresses within Lahore:</p><ul><li>Free home delivery</li><li>Cash on Delivery available</li><li>Pay only the listed product price — no extra delivery charge</li></ul></div>
+<div class="delivery-card"><span class="badge blue">OTHER CITIES IN PAKISTAN</span><h3>Advance Product Payment</h3><p>For orders outside Lahore:</p><ul><li>Contact us first to confirm the order</li><li>Bank details are shared privately after confirmation</li><li>Pay the product price in advance</li><li>After dispatch, pay courier charges to the courier when the parcel arrives</li></ul></div>
+</div></div></section>
+<section id="order"><div class="container"><div class="overline">Simple order process</div><h2>How to Order</h2><p class="sub">A quick, direct process — no complicated checkout.</p>
+<div class="how">
+<div class="step"><div class="n">STEP 01</div><h3>Choose your product</h3><p>Browse the real photos and prices above.</p></div>
+<div class="step"><div class="n">STEP 02</div><h3>Message us</h3><p>Send the product name and your city on WhatsApp.</p></div>
+<div class="step"><div class="n">STEP 03</div><h3>Confirm your order</h3><p>We confirm stock, address and payment method.</p></div>
+<div class="step"><div class="n">STEP 04</div><h3>Receive your parcel</h3><p>Lahore: COD. Other cities: advance product payment.</p></div>
+</div></div></section>
+<section><div class="container"><div class="social"><div><div class="overline">Stay connected</div><h2>Follow SS BOXDROP</h2><p>Visit our Facebook page for more product photos, videos and updates.</p></div><a class="btn dark" href="https://www.facebook.com/share/1A2pfUm8X9/" target="_blank" rel="noopener">Open Facebook Page ↗</a></div></div></section>
+</main>
+<footer><div class="container">© SS BOXDROP · Quality Electronics at Honest Prices · WhatsApp 0337 9789111</div></footer>
+<a class="btn float" href="https://wa.me/923379789111">WhatsApp Order ↗</a>
+</body></html>
